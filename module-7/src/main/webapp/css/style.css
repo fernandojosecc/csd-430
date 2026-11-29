@@ -1,0 +1,113 @@
+/*
+  Name: Fernando Contreras
+  Date: November 28, 2026
+  Assignment: CSD 430 Module 7 - CRUD-CREATE and JavaBeans (Project Part 2)
+  Purpose: Blue style sheet shared by every page in the project.
+*/
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    color: #222222;
+    background-color: #eef3f9;
+}
+
+.page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 28px 36px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(31, 78, 121, 0.15);
+}
+
+h1 {
+    margin-top: 0;
+    padding-bottom: 12px;
+    color: #1f4e79;
+    border-bottom: 3px solid #b7d1ee;
+}
+
+h2 { color: #1f4e79; margin-top: 28px; }
+
+.description { font-size: 1.05rem; }
+
+a { color: #1a5ea8; }
+
+/* Home page links */
+.links { list-style: none; padding: 0; }
+.links li { margin-bottom: 16px; padding: 14px 16px; background-color: #f4f8fd; border-left: 4px solid #1f4e79; border-radius: 4px; }
+.links a { text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+.note { color: #666666; font-style: italic; }
+
+/* Field list */
+.fields { line-height: 1.7; }
+
+/* Form */
+.field { margin: 16px 0; }
+.field label { display: block; margin-bottom: 6px; font-weight: bold; color: #1f4e79; }
+.field input,
+.field select {
+    width: 100%;
+    max-width: 360px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #9db5d1;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+.field input:focus,
+.field select:focus { outline: 3px solid #9cc3ee; }
+
+.buttons button {
+    padding: 10px 24px;
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: #1f4e79;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.buttons button:hover { background-color: #163a5c; }
+
+/* Messages */
+.error {
+    padding: 12px 16px;
+    color: #7b1e14;
+    background-color: #fdecea;
+    border-left: 4px solid #c0392b;
+}
+.success {
+    padding: 12px 16px;
+    color: #1b5e20;
+    background-color: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+}
+
+/* Table */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 14px; border: 1px solid #c9d6e6; text-align: left; }
+thead th { color: #ffffff; background-color: #1f4e79; }
+tbody tr:nth-child(even) { background-color: #f4f8fd; }
+tbody tr.new { background-color: #fff3c4; font-weight: bold; }
+
+.footer { margin-top: 28px; font-size: 0.85rem; text-align: center; color: #777777; }
+
+/* Small screens */
+@media (max-width: 600px) {
+    .page { padding: 20px 16px; }
+    th, td { padding: 8px; font-size: 0.9rem; }
+    .field input, .field select { max-width: none; }
+}
+
+/* Printing */
+@media print {
+    body { background-color: #ffffff; padding: 0; }
+    .page { box-shadow: none; }
+}
